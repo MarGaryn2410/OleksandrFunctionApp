@@ -1,0 +1,1 @@
+Azure Function that acts as a façade for an OpenAI LLM model.
